@@ -1,6 +1,6 @@
 # Hi, I'm Tábita Toledo 
-- 💻 ADS Student 
-- 📊 Data Analytics Intern
+- 💻 ADS 
+- 📊 Data Analyst
 - 🐍 Currently studing <b>PYTHON</b> and <b> SQL </b>
 
 
